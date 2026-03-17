@@ -1,0 +1,360 @@
+message
+length = 1380
+period = 6000
+deadline = 530
+linkNbr = 4
+link = 35
+link = 30
+link = 20
+link = 12
+initOffset = 0
+
+message
+length = 639
+period = 4000
+deadline = 705
+linkNbr = 3
+link = 23
+link = 29
+link = 34
+initOffset = 0
+
+message
+length = 655
+period = 2000
+deadline = 751
+linkNbr = 2
+link = 43
+link = 46
+initOffset = 0
+
+message
+length = 1164
+period = 8000
+deadline = 874
+linkNbr = 5
+link = 37
+link = 30
+link = 20
+link = 10
+link = 6
+initOffset = 0
+
+message
+length = 1218
+period = 4000
+deadline = 525
+linkNbr = 3
+link = 15
+link = 10
+link = 4
+initOffset = 0
+
+message
+length = 1424
+period = 10000
+deadline = 828
+linkNbr = 4
+link = 25
+link = 20
+link = 10
+link = 6
+initOffset = 0
+
+message
+length = 1191
+period = 4000
+deadline = 601
+linkNbr = 5
+link = 41
+link = 40
+link = 30
+link = 20
+link = 18
+initOffset = 0
+
+message
+length = 1241
+period = 6000
+deadline = 511
+linkNbr = 3
+link = 15
+link = 19
+link = 26
+initOffset = 0
+
+message
+length = 713
+period = 2000
+deadline = 848
+linkNbr = 3
+link = 33
+link = 39
+link = 46
+initOffset = 0
+
+message
+length = 1404
+period = 4000
+deadline = 566
+linkNbr = 3
+link = 11
+link = 10
+link = 8
+initOffset = 0
+
+message
+length = 784
+period = 10000
+deadline = 637
+linkNbr = 3
+link = 33
+link = 30
+link = 24
+initOffset = 0
+
+message
+length = 1068
+period = 8000
+deadline = 717
+linkNbr = 3
+link = 17
+link = 10
+link = 8
+initOffset = 0
+
+message
+length = 652
+period = 6000
+deadline = 547
+linkNbr = 3
+link = 23
+link = 29
+link = 38
+initOffset = 0
+
+message
+length = 1106
+period = 10000
+deadline = 981
+linkNbr = 5
+link = 7
+link = 9
+link = 19
+link = 29
+link = 36
+initOffset = 0
+
+message
+length = 1128
+period = 6000
+deadline = 931
+linkNbr = 3
+link = 27
+link = 20
+link = 18
+initOffset = 0
+
+message
+length = 584
+period = 6000
+deadline = 848
+linkNbr = 3
+link = 11
+link = 19
+link = 22
+initOffset = 0
+
+message
+length = 782
+period = 2000
+deadline = 597
+linkNbr = 3
+link = 5
+link = 9
+link = 14
+initOffset = 0
+
+message
+length = 1282
+period = 8000
+deadline = 917
+linkNbr = 4
+link = 21
+link = 29
+link = 39
+link = 48
+initOffset = 0
+
+message
+length = 788
+period = 6000
+deadline = 944
+linkNbr = 2
+link = 25
+link = 24
+initOffset = 0
+
+message
+length = 641
+period = 4000
+deadline = 944
+linkNbr = 4
+link = 7
+link = 9
+link = 19
+link = 28
+initOffset = 0
+
+message
+length = 1076
+period = 4000
+deadline = 504
+linkNbr = 4
+link = 1
+link = 9
+link = 19
+link = 22
+initOffset = 0
+
+message
+length = 1387
+period = 4000
+deadline = 733
+linkNbr = 3
+link = 23
+link = 20
+link = 14
+initOffset = 0
+
+message
+length = 586
+period = 6000
+deadline = 675
+linkNbr = 5
+link = 45
+link = 40
+link = 30
+link = 20
+link = 16
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 509
+linkNbr = 2
+link = 43
+link = 46
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 612
+linkNbr = 4
+link = 41
+link = 40
+link = 30
+link = 24
+initOffset = 0
+
+message
+length = 958
+period = 2000
+deadline = 558
+linkNbr = 3
+link = 13
+link = 10
+link = 6
+initOffset = 0
+
+message
+length = 681
+period = 8000
+deadline = 952
+linkNbr = 2
+link = 21
+link = 26
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 634
+linkNbr = 3
+link = 41
+link = 40
+link = 36
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 539
+linkNbr = 2
+link = 31
+link = 38
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 958
+linkNbr = 4
+link = 27
+link = 29
+link = 39
+link = 46
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 643
+linkNbr = 2
+link = 7
+link = 2
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 667
+linkNbr = 3
+link = 1
+link = 9
+link = 12
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 711
+linkNbr = 4
+link = 21
+link = 29
+link = 39
+link = 46
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 895
+linkNbr = 3
+link = 15
+link = 10
+link = 4
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 557
+linkNbr = 3
+link = 23
+link = 29
+link = 32
+initOffset = 0
+

@@ -1,0 +1,53 @@
+﻿  analysis.c
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(11,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(23,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(43,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(252,24): warning C4013: 'checkSharedLink' undefined; assuming extern returning int
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(275,84): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(294,85): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(308,85): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(315,84): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(400,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(400,31): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(424,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(424,31): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(426,128): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(431,130): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(434,114): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(457,29): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(457,32): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(458,97): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(459,103): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(495,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(497,148): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(512,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(514,137): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(558,29): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(578,29): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(534,12): warning C4101: 'phase': unreferenced local variable
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(611,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(611,31): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(613,137): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(618,139): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(621,123): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(643,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(643,31): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(648,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(648,31): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(691,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(711,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(731,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(750,28): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(676,12): warning C4101: 'phase': unreferenced local variable
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(810,30): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(818,149): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(833,30): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(840,152): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(886,35): warning C4244: '=': conversion from 'time_type' to 'int', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(893,49): warning C4244: 'function': conversion from 'time_type' to 'long', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(894,113): warning C4244: '=': conversion from 'double' to 'time_type', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(973,33): warning C4244: '=': conversion from 'time_type' to 'int', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(1010,33): warning C4244: '=': conversion from 'time_type' to 'int', possible loss of data
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(852,19): warning C4101: 'x': unreferenced local variable
+C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\analysis.c(68): warning C4715: 'getClass': not all control paths return a value
+  AVB_analysis.vcxproj -> C:\Users\dmu01\OneDrive - Mälardalens högskola\PhD\AVBMaxTTBlocking\AVB_analysis\Debug\AVB_analysis.exe

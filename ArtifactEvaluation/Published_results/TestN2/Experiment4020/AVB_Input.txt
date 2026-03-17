@@ -1,0 +1,888 @@
+message
+length = 1491
+period = 8000
+deadline = 8000
+priority = ClassA
+linkNbr = 4
+link = 21
+link = 29
+link = 39
+link = 42
+jitterIn = 21
+initOffset = 0
+
+message
+length = 514
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 5
+link = 17
+link = 19
+link = 29
+link = 39
+link = 48
+jitterIn = 0
+initOffset = 0
+
+message
+length = 707
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 4
+link = 1
+link = 9
+link = 19
+link = 28
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1295
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 5
+link = 7
+link = 9
+link = 19
+link = 29
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1007
+period = 8000
+deadline = 8000
+priority = ClassA
+linkNbr = 4
+link = 5
+link = 9
+link = 19
+link = 26
+jitterIn = 0
+initOffset = 0
+
+message
+length = 648
+period = 6000
+deadline = 6000
+priority = ClassB
+linkNbr = 6
+link = 41
+link = 40
+link = 30
+link = 20
+link = 10
+link = 2
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1371
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 4
+link = 47
+link = 40
+link = 30
+link = 28
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1368
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 3
+link = 41
+link = 40
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1122
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 4
+link = 17
+link = 19
+link = 29
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1289
+period = 6000
+deadline = 6000
+priority = ClassB
+linkNbr = 2
+link = 15
+link = 14
+jitterIn = 7
+initOffset = 0
+
+message
+length = 867
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 4
+link = 7
+link = 9
+link = 19
+link = 24
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1054
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 2
+link = 25
+link = 28
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1003
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 3
+link = 13
+link = 10
+link = 8
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1202
+period = 6000
+deadline = 6000
+priority = ClassB
+linkNbr = 3
+link = 5
+link = 9
+link = 18
+jitterIn = 9
+initOffset = 0
+
+message
+length = 1341
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 6
+link = 43
+link = 40
+link = 30
+link = 20
+link = 10
+link = 8
+jitterIn = 22
+initOffset = 0
+
+message
+length = 1132
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 5
+link = 5
+link = 9
+link = 19
+link = 29
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1090
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 3
+link = 37
+link = 30
+link = 24
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1489
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 4
+link = 35
+link = 30
+link = 20
+link = 12
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1134
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 2
+link = 21
+link = 26
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1198
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 3
+link = 23
+link = 29
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1026
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 4
+link = 35
+link = 30
+link = 20
+link = 12
+jitterIn = 29
+initOffset = 0
+
+message
+length = 522
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 6
+link = 43
+link = 40
+link = 30
+link = 20
+link = 10
+link = 2
+jitterIn = 0
+initOffset = 0
+
+message
+length = 764
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 2
+link = 43
+link = 46
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1271
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 6
+link = 7
+link = 9
+link = 19
+link = 29
+link = 39
+link = 46
+jitterIn = 0
+initOffset = 0
+
+message
+length = 800
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 3
+link = 5
+link = 9
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 919
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 2
+link = 1
+link = 6
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1371
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 2
+link = 15
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1259
+period = 2000
+deadline = 2000
+priority = ClassB
+linkNbr = 5
+link = 7
+link = 9
+link = 19
+link = 29
+link = 34
+jitterIn = 0
+initOffset = 0
+
+message
+length = 540
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 3
+link = 5
+link = 9
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1351
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 3
+link = 25
+link = 29
+link = 34
+jitterIn = 0
+initOffset = 0
+
+message
+length = 720
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 3
+link = 43
+link = 40
+link = 38
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1325
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 3
+link = 13
+link = 19
+link = 26
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1281
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 2
+link = 31
+link = 34
+jitterIn = 0
+initOffset = 0
+
+message
+length = 739
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 5
+link = 7
+link = 9
+link = 19
+link = 29
+link = 34
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1367
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 4
+link = 45
+link = 40
+link = 30
+link = 24
+jitterIn = 0
+initOffset = 0
+
+message
+length = 969
+period = 6000
+deadline = 6000
+priority = ClassB
+linkNbr = 3
+link = 5
+link = 9
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1357
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 4
+link = 3
+link = 9
+link = 19
+link = 24
+jitterIn = 0
+initOffset = 0
+
+message
+length = 826
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 6
+link = 45
+link = 40
+link = 30
+link = 20
+link = 10
+link = 2
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1024
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 5
+link = 15
+link = 19
+link = 29
+link = 39
+link = 46
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1294
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 4
+link = 7
+link = 9
+link = 19
+link = 26
+jitterIn = 0
+initOffset = 0
+
+message
+length = 567
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 3
+link = 23
+link = 29
+link = 36
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1032
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 3
+link = 37
+link = 30
+link = 22
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1015
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 2
+link = 11
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1108
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 3
+link = 11
+link = 10
+link = 4
+jitterIn = 0
+initOffset = 0
+
+message
+length = 964
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 2
+link = 35
+link = 38
+jitterIn = 0
+initOffset = 0
+
+message
+length = 924
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 3
+link = 37
+link = 39
+link = 46
+jitterIn = 49
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 2
+link = 15
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1395
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 2
+link = 13
+link = 18
+jitterIn = 0
+initOffset = 0
+
+message
+length = 635
+period = 4000
+deadline = 4000
+priority = ClassA
+linkNbr = 4
+link = 25
+link = 20
+link = 10
+link = 2
+jitterIn = 50
+initOffset = 0
+
+message
+length = 1416
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 3
+link = 27
+link = 20
+link = 18
+jitterIn = 13
+initOffset = 0
+
+message
+length = 630
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 2
+link = 45
+link = 42
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1239
+period = 6000
+deadline = 6000
+priority = ClassB
+linkNbr = 3
+link = 23
+link = 20
+link = 16
+jitterIn = 0
+initOffset = 0
+
+message
+length = 591
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 3
+link = 5
+link = 9
+link = 12
+jitterIn = 78
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 2
+link = 13
+link = 16
+jitterIn = 0
+initOffset = 0
+
+message
+length = 807
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 3
+link = 5
+link = 9
+link = 18
+jitterIn = 6
+initOffset = 0
+
+message
+length = 534
+period = 2000
+deadline = 2000
+priority = ClassB
+linkNbr = 4
+link = 37
+link = 30
+link = 20
+link = 16
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1030
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 2
+link = 11
+link = 14
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 3
+link = 13
+link = 10
+link = 4
+jitterIn = 0
+initOffset = 0
+
+message
+length = 931
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 3
+link = 47
+link = 40
+link = 34
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1026
+period = 2000
+deadline = 2000
+priority = ClassB
+linkNbr = 4
+link = 23
+link = 20
+link = 10
+link = 4
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 3
+link = 35
+link = 39
+link = 42
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1266
+period = 4000
+deadline = 4000
+priority = ClassB
+linkNbr = 2
+link = 25
+link = 28
+jitterIn = 0
+initOffset = 0
+
+message
+length = 628
+period = 6000
+deadline = 6000
+priority = ClassA
+linkNbr = 2
+link = 45
+link = 42
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 2
+link = 33
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 3
+link = 47
+link = 40
+link = 38
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1271
+period = 8000
+deadline = 8000
+priority = ClassB
+linkNbr = 3
+link = 5
+link = 9
+link = 14
+jitterIn = 0
+initOffset = 0
+
+message
+length = 646
+period = 2000
+deadline = 2000
+priority = ClassA
+linkNbr = 4
+link = 23
+link = 29
+link = 39
+link = 48
+jitterIn = 0
+initOffset = 0
+
+message
+length = 1452
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 2
+link = 25
+link = 28
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 3
+link = 21
+link = 29
+link = 38
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 3
+link = 17
+link = 10
+link = 4
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassA
+linkNbr = 3
+link = 23
+link = 29
+link = 32
+jitterIn = 0
+initOffset = 0
+
+message
+length = 500
+period = 10000
+deadline = 10000
+priority = ClassB
+linkNbr = 3
+link = 35
+link = 39
+link = 46
+jitterIn = 0
+initOffset = 0
+
